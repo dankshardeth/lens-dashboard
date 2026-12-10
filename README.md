@@ -2,7 +2,7 @@
 
 A static, free-to-run dashboard of Lens Protocol (Lens Chain) activity:
 
-- daily content by client (Hey, Orb, Firefly, Palus, the 3 most active other apps, and "Other apps")
+- daily content by client (Hey, Orb, Firefly, Palus, tabs, the 2 most active other apps, and "Other apps")
 - posts, comments, quotes and reposts per day
 - active posters (unique accounts) per day and per period
 - new accounts per day
