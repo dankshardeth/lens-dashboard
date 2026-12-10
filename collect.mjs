@@ -29,8 +29,9 @@ export const HIGHLIGHT = {
   "0x3c8029ffe72ef83cff2b7a770bab3a0a2960eeb8": "Orb",
   "0x2f205d5bbdb60c170adf81fb6c0f2f79331f3fae": "Firefly",
   "0xca01da446811d76aa7ad885e5fa39df2031096cb": "Palus",
+  "0x66612219e79d9367043d7c87e6a955ef89e98b3e": "tabs",
 };
-export const TOP_OTHER_APPS = 3; // 4 highlighted + 3 + "Other" = 8 series
+export const TOP_OTHER_APPS = 2; // 5 highlighted + 2 + "Other" = 8 series
 
 // Apps whose content is automated spam. Hidden when the dashboard's "Hide spam apps" filter is on.
 export const SPAM_APPS = {
